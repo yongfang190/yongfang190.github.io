@@ -3,8 +3,13 @@
   "name": "Network and Distributed System Security Symposium",
   "slug": "ndss",
   "official_home": "https://www.ndss-symposium.org/",
-  "official_url_pattern": "https://www.ndss-symposium.org/ndss2026/accepted-papers/",
+  "official_url_pattern": "https://www.ndss-symposium.org/ndss2027/accepted-papers/",
   "years": {
+    "2027": {
+      "count": 65,
+      "source": "official",
+      "official_source_url": "https://www.ndss-symposium.org/ndss2027/accepted-papers/"
+    },
     "2026": {
       "count": 258,
       "source": "official",
@@ -24,12 +29,7 @@
       "count": 87,
       "source": "official",
       "official_source_url": "https://www.ndss-symposium.org/ndss2023/accepted-papers/"
-    },
-    "2022": {
-      "count": 81,
-      "source": "official",
-      "official_source_url": "https://www.ndss-symposium.org/ndss2022/accepted-papers/"
     }
   },
-  "last_updated": "2026-12-31T10:13:01.147597Z"
+  "last_updated": "2027-01-01T10:42:58.591488Z"
 }
